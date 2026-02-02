@@ -49,3 +49,8 @@ a functioning embedded system.
 
 ## Status
 Completed – open for improvement
+
+## Optional Visuals
+![Lighting Circuit Diagram](assets/smart_lighting_circuit.png)
+![Arduino Setup](assets/arduino_setup.png)
+
